@@ -1,0 +1,30 @@
+{
+  "backend": "python",
+  "duration_h": 12.0,
+  "onset_h": 2.0,
+  "sample_interval_s": 180,
+  "normal_training_seeds": [
+    1000,
+    1001,
+    1002,
+    1003,
+    1004
+  ],
+  "normal_calibration_seeds": [
+    2000,
+    2001,
+    2002,
+    2003
+  ],
+  "test_repetitions": 3,
+  "initial_features": 156,
+  "nonconstant_features": 156,
+  "components": 85,
+  "variance_percent": 95.0138555727143,
+  "t2_limit": 140.28068425541468,
+  "spe_limit": 18.46129301538987,
+  "percentile": 99.5,
+  "persistence": 3,
+  "lag_order": 2,
+  "onset_boundary": "Nominal sample at 2.00 h is pre-fault; first post-fault sample 2.05 h."
+}

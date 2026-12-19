@@ -1,0 +1,13 @@
+{
+  "simulator_version": "2.5.0",
+  "source": "Course simulator from uploaded TEP_Transfer.zip; pure Python backend",
+  "official_repository": "https://github.com/jkitchin/tennessee-eastman-profbraatz",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "matplotlib": "3.10.8",
+  "normal_datasets_sha256": "70f011ca66e422dcb652f67678dc0b9cf39f9c89daede70de68cb9532b391f7b",
+  "transfer_zip_sha256": "531ee0db680d09e0c300ca61f6ffb661ccfd645473ac922502becfb3ba47e75d",
+  "transfer_validation": "Seed 1000, first 21 samples (1 h), 52 variables, maximum absolute difference 4.618527782440651e-12; np.allclose true (rtol, atol 1e-7)."
+}

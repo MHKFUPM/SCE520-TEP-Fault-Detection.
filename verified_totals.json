@@ -1,0 +1,14 @@
+{
+  "normal_samples": 3057,
+  "false_alarms": 1,
+  "fault_samples": 11753,
+  "fault_alarms": 7524,
+  "detected": 51,
+  "missed": 9,
+  "shutdown": 3,
+  "sample_FDR_percent": 64.01769760912107,
+  "pooled_FAR_percent": 0.03271180896303565,
+  "run_detection_percent": 85.0,
+  "mean_delay_min_detected": 56.941176470610245,
+  "validation": "PASS: all 63 test CSVs, sample times, independent seeds, persistence alarms, per-run counts and per-fault aggregates independently verified"
+}
